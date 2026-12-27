@@ -1,0 +1,9 @@
+# Python Bytes
+*.py[cod]
+_pycache__/
+
+# env Secrets
+.env
+
+# virtual environment
+venv/
