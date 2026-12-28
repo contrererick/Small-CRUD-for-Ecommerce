@@ -13,5 +13,8 @@ class User(models.AbstractUser):
     dob = models.DateField(blank=True, null=True)  # Date of Birth field
     user_type = models.CharField(max_length=50, choices=[('admin', 'Admin'), ('user', 'User'), ('seller', 'Seller')], default='user')
 
+    USERNAME_FIELD = 'email'  # Log in with email instead of username
+    REQUIRED_FIELDS = ['name','user_type']  # Extra fields requested by createsuperuser
+
     def __str__(self):
         return self.email
