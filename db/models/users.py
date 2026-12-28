@@ -11,7 +11,7 @@ class User(models.AbstractUser):
     name = models.CharField(max_length=150)
     address = models.CharField(max_length=255, blank=True, null=True)
     dob = models.DateField(blank=True, null=True)  # Date of Birth field
-    user_type = models.CharField(max_length=50, choices=[('admin', 'Admin'), ('user', 'User')], default='user')
+    user_type = models.CharField(max_length=50, choices=[('admin', 'Admin'), ('user', 'User'), ('seller', 'Seller')], default='user')
 
     def __str__(self):
         return self.email
